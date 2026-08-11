@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Pipeline output (regenerate by running main.py, not meant to be committed)
+output/
+
+# Query result CSVs for tools that can't connect to the DB directly
+# (regenerate by running export_query_results.py)
+query_exports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Tableau temporary lock file (created while a workbook is open)
+.~*.twbr
