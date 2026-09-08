@@ -18,11 +18,11 @@ visualizes the results.
 
 ## Key findings
 
-- **Unemployment fully recovered from COVID, then started drifting back up.** The rate spiked from 2.85% (2019) to 6.83% (2020), recovered past its pre-pandemic level to 2.77% by 2022 -- and has been climbing again since, reaching 3.7% by mid-2026.
+- **Unemployment fully recovered from the pandemic, then began rising again.** The rate rose from 2.85% (2019) to 6.83% (2020), recovered below its pre-pandemic level to 2.77% by 2022, and has climbed steadily since, reaching 3.7% by mid-2026.
 - **Professional and business services is the region's highest-paying broad industry**, averaging $1,809/week in the most recently disclosed quarter -- more than 3x the lowest-paying sector shown (Leisure and hospitality, $512/week).
-- **Goods-producing industries are growing fastest right now** (+4.1% year-over-year employment growth), while Trade, transportation, and utilities actually contracted slightly (-0.7%) over the same period -- Richmond's growth isn't evenly spread across sectors.
-- **Employment and unemployment grew together from 2022-2024**, a slightly counterintuitive pairing (total private employment rose from 542K to 551K while the unemployment rate also ticked up from 2.77% to 3.04%) that's more consistent with labor force growth outpacing job growth than with a weakening economy.
-- **BLS's industry-level data gets much more complete with age**: only ~38% of industry rows are suppressed for confidentiality/timing in 2022-2023, versus ~99% for 2024-2025 -- recent quarters simply haven't finished BLS's revision cycle yet. Broad sector-level figures stay reliable throughout; it's narrow, granular categories that take longest to disclose.
+- **Goods-producing industries are currently growing fastest** (+4.1% year-over-year employment growth), while Trade, transportation, and utilities contracted slightly (-0.7%) over the same period -- growth is not evenly distributed across Richmond's economy.
+- **Employment and unemployment rose together from 2022-2024**, a counterintuitive pairing (total private employment increased from 542K to 551K while the unemployment rate also rose from 2.77% to 3.04%) that is more consistent with labor force growth outpacing job growth than with a weakening economy.
+- **BLS's industry-level data becomes substantially more complete over time**: only about 38% of industry rows are suppressed for confidentiality or timing in 2022-2023, compared with roughly 99% in 2024-2025 -- recent quarters have simply not completed BLS's revision cycle yet. Broad sector-level figures remain reliable throughout; it is narrow, granular categories that take longest to disclose.
 
 ## Data sources
 
