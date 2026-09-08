@@ -81,10 +81,15 @@ FROM (
     GROUP BY year
 ) u
 JOIN (
+    -- HAVING COUNT(*) = 2 requires BOTH domains (Goods-producing + Service-
+    -- providing) to be non-suppressed before summing -- without it, a year
+    -- where only one domain disclosed would silently report an
+    -- artificially low total instead of being excluded as incomplete.
     SELECT CAST(year AS TEXT) AS year, SUM(avg_employment) AS total_q4_employment
     FROM industry_wages
     WHERE quarter = 4 AND industry_code IN ('101', '102') AND avg_employment IS NOT NULL
     GROUP BY year
+    HAVING COUNT(*) = 2
 ) q ON u.year = q.year
 ORDER BY u.year;
 
